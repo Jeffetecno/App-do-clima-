@@ -1,0 +1,329 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:
+linear-gradient(
+180deg,
+#050505 0%,
+#111 100%
+);
+
+color:#f5f5f5;
+
+font-family:'Orbitron',sans-serif;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+min-height:100vh;
+
+padding:30px;
+
+}
+
+/* PAINEL PRINCIPAL */
+
+.container{
+
+width:100%;
+max-width:1100px;
+
+background:#111;
+
+border:4px solid #2c2c2c;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:
+0 0 25px rgba(255,255,255,.08);
+
+}
+
+/* CABEÇALHO ESTILO JORNAL */
+
+.top-bar{
+
+background:#c40000;
+
+padding:15px 25px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+border-bottom:3px solid #fff;
+
+}
+
+.top-bar h1{
+
+font-size:28px;
+
+letter-spacing:4px;
+
+color:white;
+
+}
+
+.live{
+
+background:white;
+
+color:#c40000;
+
+padding:6px 12px;
+
+border-radius:50px;
+
+font-size:12px;
+
+font-weight:bold;
+
+}
+
+/* SUBTITULO */
+
+.subtitle{
+
+padding:15px 25px;
+
+background:#1b1b1b;
+
+font-size:14px;
+
+color:#aaa;
+
+border-bottom:1px solid #333;
+
+}
+
+/* AREA DE PESQUISA */
+
+.search-box{
+
+display:flex;
+
+gap:10px;
+
+padding:25px;
+
+background:#151515;
+
+border-bottom:1px solid #2a2a2a;
+
+}
+
+input{
+
+flex:1;
+
+padding:16px;
+
+background:#202020;
+
+border:1px solid #333;
+
+border-radius:8px;
+
+color:white;
+
+font-size:16px;
+
+outline:none;
+
+}
+
+input:focus{
+
+border-color:#c40000;
+
+box-shadow:0 0 10px rgba(255,0,0,.3);
+
+}
+
+button{
+
+padding:16px 28px;
+
+background:#c40000;
+
+border:none;
+
+border-radius:8px;
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#ff1a1a;
+
+transform:scale(1.03);
+
+}
+
+/* CLIMA PRINCIPAL */
+
+#weatherResult{
+
+padding:35px;
+
+background:
+linear-gradient(
+90deg,
+#171717,
+#101010
+);
+
+border-bottom:1px solid #2a2a2a;
+
+}
+
+#weatherResult h2{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+color:#fff;
+
+}
+
+#weatherResult p{
+
+font-size:18px;
+
+margin:10px 0;
+
+color:#ddd;
+
+}
+
+/* PREVISÃO */
+
+#forecast{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(160px,1fr));
+
+gap:15px;
+
+padding:25px;
+
+background:#111;
+
+}
+
+/* CARDS */
+
+.card-dia{
+
+background:#1b1b1b;
+
+padding:20px;
+
+border-radius:10px;
+
+border-top:4px solid #c40000;
+
+transition:.3s;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.card-dia::before{
+
+content:"WEATHER";
+
+position:absolute;
+
+top:10px;
+right:-25px;
+
+font-size:10px;
+
+transform:rotate(45deg);
+
+color:rgba(255,255,255,.06);
+
+}
+
+.card-dia:hover{
+
+transform:translateY(-6px);
+
+background:#222;
+
+box-shadow:
+0 0 20px rgba(255,0,0,.15);
+
+}
+
+.card-dia h3{
+
+margin-bottom:15px;
+
+font-size:18px;
+
+color:#fff;
+
+border-bottom:1px solid #333;
+
+padding-bottom:8px;
+
+}
+
+.card-dia p{
+
+margin:8px 0;
+
+color:#ccc;
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:700px){
+
+.top-bar{
+
+flex-direction:column;
+gap:10px;
+
+text-align:center;
+
+}
+
+.search-box{
+
+flex-direction:column;
+
+}
+
+#weatherResult h2{
+
+font-size:30px;
+
+}
+
+}

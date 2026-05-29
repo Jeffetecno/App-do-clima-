@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather forecast</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>☁ Weather forecast</h1>
+
+<p class="subtitle">
+Sistema climático automotivo
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="city"
+placeholder="Digite a cidade..."
+>
+
+<button onclick="getWeather()">
+
+Buscar
+
+</button>
+
+</div>
+
+<div id="loading"></div>
+
+<div id="weatherResult"></div>
+
+<div id="forecast"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
